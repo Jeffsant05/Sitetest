@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* FUNDO */
+#bgCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* HEADER */
+header {
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #00f7ff;
+  text-shadow: 
+    0 0 6px #00f7ff,
+    0 0 12px #00f7ff;
+}
+
+header p {
+  opacity: 0.8;
+}
+
+/* CAIXA */
+.question-box {
+  background: rgba(15, 23, 42, 0.85);
+  padding: 30px;
+  border-radius: 20px;
+  display: inline-block;
+
+  border: 1px solid rgba(0,255,255,0.2);
+  box-shadow:
+    0 0 10px rgba(0,255,255,0.2);
+}
+
+h3 {
+  color: #22d3ee;
+  text-shadow: 0 0 8px #22d3ee;
+}
+
+/* BOTÕES */
+.buttons {
+  margin-top: 25px;
+  position: relative;
+  height: 150px;
+}
+
+button {
+  padding: 14px 25px;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  position: absolute;
+  transition: transform 0.15s ease, box-shadow 0.2s;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* SIM */
+#yes {
+  background: transparent;
+  color: #22c55e;
+  border: 2px solid #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+  left: 10%;
+}
+
+/* NÃO */
+#no {
+  background: transparent;
+  color: #ef4444;
+  border: 2px solid #ef4444;
+  box-shadow: 0 0 10px #ef4444;
+  left: 55%;
+}
+
+/* RESPOSTA */
+#response {
+  margin-top: 30px;
+  font-size: 1.2rem;
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  background: #020617;
+  margin-top: 50px;
+}
